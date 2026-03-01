@@ -1,0 +1,28 @@
+# Environment variables
+.env
+*.env
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Backend (Maven/Spring Boot)
+email-writer-backend/target/
+email-writer-backend/.mvn/wrapper/maven-wrapper.jar
+email-writer-backend/HELP.md
+
+# Frontend (Python)
+email-writer-frontend/__pycache__/
+email-writer-frontend/*.pyc
+email-writer-frontend/venv/
+email-writer-frontend/.streamlit/
+
+# Logs
+*.log
+
+# Sensitive information
+**/application-local.properties
